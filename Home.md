@@ -1,8 +1,8 @@
 ## Por que esse Projeto?
-Você ja parou para pensar em quanto tempo você gasta para criar uma interface que garante todas as consistencias necessárias a cada propriedade? E quanto as suas interfaces de API's, como você faria para desenvolver todo o front-end de modo que todo o suporte a solicitações HTTP fosse sólido? E se você optar em desenvolver mais de um projeto distribuido, como faria para ter o mesmo espaço de trabalho? É pensando em tudo isso que o projeto Rucula está sendo desenvolvido. A seguir mostraremos alguns dos conceitos mais importates do projeto Rucula.
+Você ja parou para pensar em quanto tempo você gasta para criar uma interface que garante todas as consistencias necessárias a cada propriedade? E quanto a suas interfaces de API's, como você faria para desenvolver todo o front-end de modo que todo o suporte a solicitações HTTP fosse sólido? E se você optar em desenvolver mais de um projeto distribuido, como faria para ter o mesmo espaço de trabalho? É pensando em tudo isso que o projeto Rucula está sendo desenvolvido. A seguir mostraremos alguns dos conceitos mais importates do projeto Rucula.
 
-## Conceito do Objeto Soft
-Como o nome sugere, a criação de objetos no Rucula deve ser leve, pois é inviavel do ponto de vista de consistencias, mensagens e manipulação do propridades, um processo que seja executado em um conjunto de todas as possiveis propriedades.
+## Conceito de Objeto Soft
+Como o nome sugere, a criação de objetos no Rucula deve ser leve, pois é inviavel do ponto de vista de consistencias, mensagens e manipulação de propridades, um processo que seja executado em um conjunto de todas as possiveis propriedades.
 ### A Inicialização dos objetos
 Assim que os frames da janela é carregado, também é criado os objetos representantes, esses objetos são iniciados em um estado vazio
 ### A criação das propriedades
@@ -11,7 +11,6 @@ Após a criação dos objetos, as propriedades já estão aptas a serem criadas.
 **Nota:** Você deve estar se perguntando, **"Ok, mas se o objeto é criado a cada evento no input, isso não deixa o objeto anemico e com risco de ser enviado com propriedades inexistentes?** A resposta para isse é NÂO! A seguir mostraremos o conceito da **tabela de Dependencia**, que é sem duvidas o que dá sentido para as demais checagens das propriedades. 
 
 ## Conceito da Tabela de Dependencia
-
 
 ## O Objeto de configuração
 ```json
