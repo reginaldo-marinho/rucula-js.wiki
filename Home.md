@@ -50,11 +50,12 @@ As Partes Lógicas do Valor
 
 |Dependência|Descrição|
 |-|-|
-|1|
-|2
-|3
-|4
-|5
+|1|Obrigatório|
+|2|Quantidade máxima de caracteres|
+|3|Número máximo|
+|4|Número Mínimo|
+|5|Expressão Regular|
+
 
 
 
