@@ -34,3 +34,17 @@ Com essas definições, a rotina da tabela de dependência cria uma linha de dep
 |Usuário.id. | 1,2:32,.|
 |Usuario.nome. | 1,2:50,.|
 |Usuário.idade. |1,2:3,3:18,4:80,.|
+
+As partes lógicas da Chave
+
+As chaves são construídas a partir de três partes lógicas, [Objeto.Propriedade.Linha].
+Isso pode mudar com base nas cardinalidade  1 - 1 e 1 - 1*N
+
+Objeto = Usuário 
+Propriedade = id
+Linha = não há linha, logo o objeto é de 1 - 1
+
+As Partes Lógicas do Valor
+
+É aqui que é controlado as dependências que devem ser resolvidas. Cada dependência tem um número seguido de uma vírgula, atualmente temos 5 tipos possíveis de dependência para as propriedades.
+
