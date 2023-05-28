@@ -46,5 +46,15 @@ Linha = não há linha, logo o objeto é de 1 - 1
 
 As Partes Lógicas do Valor
 
-É aqui que é controlado as dependências que devem ser resolvidas. Cada dependência tem um número seguido de uma vírgula, atualmente temos 5 tipos possíveis de dependência para as propriedades.
+É aqui que é controlado as dependências que devem ser resolvidas. Cada dependência tem um número, atualmente existem 5 tipos possíveis de dependência para as propriedades.
+
+|Dependência|Descrição|
+|-|-|
+|1|
+|2
+|3
+|4
+|5
+
+
 
