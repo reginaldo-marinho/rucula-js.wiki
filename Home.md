@@ -33,7 +33,7 @@ Com essas definições, a rotina da tabela de dependência cria uma linha de dep
 |-----|-----|
 |Usuário.id. | 1,2:32,.|
 |Usuario.nome. | 1,2:50,.|
-|Usuário.idade. |1,2:3,3:18,4:80,.|
+|Usuário.idade. |1,2:2,3:18,4:80,.|
 
 As partes lógicas da Chave
 
@@ -55,6 +55,23 @@ As Partes Lógicas do Valor
 |3|Número máximo|
 |4|Número Mínimo|
 |5|Expressão Regular|
+
+Os tipos de dependência por si só não são relevantes, para que eles possam trazer significado para as propriedades é necessário que haja algum valor de parâmetro que auxilie na dependência, esses valores são adicionados depois do número da dependência, além disso é importante saber que o que separa o código da dependência com o parâmetro de valor é o separador ":".
+
+Vamos ao exemplo: Como vimos anteriormente, temos nosso objetivo Usuário, nele temos três prioridades, id, nome e idade, agora, como a tabela de dependência de comportaria para as seguintes premissas:
+
+1- id é obrigatório
+2- id deve ter no máximo 32 caracteres
+
+1- idade é obrigatória
+2- idade deve ter no máximo 2 caracteres
+3- idade deve ser um número de no mínimo 18
+4- idade deve ser um número de no máximo 80
+
+Os modelos chave/valor são: 
+Usuário.id. 1,2:32 e Usuário.idade 1,2:2,3:18,4:80
+
+
 
 
 
