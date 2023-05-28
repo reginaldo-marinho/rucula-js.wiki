@@ -16,9 +16,9 @@ Manter o controle sobre as propriedades de uma janela deve ser uma tarefa obriga
 ### A Criação e o Estado Inicial
 Criado antes da criação dos elementos DOM, a tabela segue um critério que define um padrão chave valor, cada chave representa um input e cada valor representa a dependência a ser resolvida e a dependência resolvida.
 
-##### O Padrão Chave/Valor e Suas Representações Lógicos
+##### O Padrão Chave/Valor e Suas Representações Lógicas
 
-O padrão chave/valor não é simplesmente qualquer Representação alfanumérica, dentro dela existem partes lógicas que possuem significados mais específicos, vejamos:
+O padrão chave/valor não é simplesmente qualquer Representação alfanumérica, dentro dele existem partes lógicas que possuem significados mais específicos, vejamos:
 
 Antes de começar, vamos imaginar que vamos criar uma tela simples para cadastro de Usuários a partir de um objeto chamado Usuario, esse objeto conterá três prioridades,  id, nome e idade, abaixo temos as seguintes definições para as propriedades.
 
@@ -35,16 +35,20 @@ Com essas definições, a rotina da tabela de dependência cria uma linha de dep
 |Usuario.nome. | 1,2:50,.|
 |Usuário.idade. |1,2:2,3:18,4:80,.|
 
-As partes lógicas da Chave
+#### As partes lógicas da Chave
 
 As chaves são construídas a partir de três partes lógicas, [Objeto.Propriedade.Linha].
 Isso pode mudar com base nas cardinalidade  1 - 1 e 1 - 1*N
 
-Objeto = Usuário 
-Propriedade = id
-Linha = não há linha, logo o objeto é de 1 - 1
+|Objeto|Propriedade|Linha|
+|-|-|-|
+|Usuário|id||
+|Usuário|nome||
+|Usuário|idade||
 
-As Partes Lógicas do Valor
+**Nota**: Não há linha, logo o objeto é de 1 - 1
+
+#### As Partes Lógicas do Valor
 
 É aqui que é controlado as dependências que devem ser resolvidas. Cada dependência tem um número, atualmente existem 5 tipos possíveis de dependência para as propriedades.
 
