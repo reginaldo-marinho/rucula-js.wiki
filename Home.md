@@ -15,11 +15,6 @@ Manter o controle sobre as propriedades de uma janela deve ser uma tarefa obriga
 
 **Nota:Além da tabela de dependência que mantém todas as dependências a serem resolvidas, por baixo dos panos também existe uma lista dependências não resolvidas, essa lista é um ponteiro para a tabela, e ela auxilia na performance dos inputs não resolvidas.**
 
-### O Declinio dos Objetos Resolvidos 📉
-Como citado anteriormente, além da tabela de dependência, existe uma lista de dependências não resolvidas. Essas dependências são criadas, removidas  e alteradas a cada interação com o usuário.
-Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
-
-
 ### A Criação e o Estado Inicial
 Criado antes da criação dos elementos DOM, a tabela segue um critério que define um padrão chave valor, cada chave representa um input e cada valor representa a dependência a ser resolvida e a dependência resolvida.
 
@@ -82,6 +77,9 @@ Vamos ao exemplo: Como vimos anteriormente, temos nosso objetivo Usuário, nele 
 Os modelos chave/valor são: 
 Usuário.id. 1,2:32 e Usuário.idade 1,2:2,3:18,4:80
 
+### O Declinio dos Objetos Resolvidos 📉
+Como citado anteriormente, além da tabela de dependência, existe uma lista de dependências não resolvidas. Essas dependências são criadas, removidas  e alteradas a cada interação com o usuário.
+Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
 
 
 
