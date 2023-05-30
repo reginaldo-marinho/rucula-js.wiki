@@ -8,10 +8,17 @@ Assim que os frames da janela é carregado, também é criado os objetos represe
 ### A criação das propriedades
 Após a criação dos objetos, as propriedades já estão aptas a serem criadas. Essas propriedades são criadas quando há perda de foco no **input** do usuário, esse evento da inicio a uma serie de verificações e no meio dessas verificações há uma instrução que cria a propriedade em foco no seu devido objeto.
 
-**Nota:** Você deve estar se perguntando, **"Ok, mas se o objeto é criado a cada evento no input, isso não deixa o objeto anemico e com risco de ser enviado com propriedades inexistentes?** A resposta para isse é NÂO! A seguir mostraremos o conceito da **tabela de Dependencia**, que é sem duvidas o que dá sentido para as demais checagens das propriedades. 
+**Nota:** Você deve estar se perguntando, **"Ok, mas se o objeto é criado a cada evento no input, isso não deixa o objeto anemico e com risco de ser enviado com propriedades inexistentes?** A resposta para isso é NÂO! A seguir mostraremos o conceito da **tabela de Dependencia**, que é sem duvidas o que dá sentido para as demais checagens das propriedades. 
 
 ## Conceito da Tabela de Dependencia
-Manter o controle sobre as propriedades de uma janela deve ser uma tarefa obrigatória e isso deve ser consistente. A tabela de dependência fornece tudo auê é necessário para o correto funcionamento da Janela.
+Manter o controle sobre as propriedades de uma janela deve ser uma tarefa obrigatória e isso deve ser consistente. A tabela de dependência fornece tudo que é necessário para o correto funcionamento de cada input na janela.
+
+**Nota:Além da tabela de dependência que mantém todas as dependências a serem resolvidas, por baixo dos panos também existe uma lista dependências não resolvidas, essa lista é um ponteiro para a tabela, e ela auxilia na performance dos inputs não resolvidas.**
+
+### O Declinio dos Objetos Resolvidos
+Como citado anteriormente, além da tabela de dependência, existe uma lista de dependências não resolvidas. Essas dependências são criadas, removidas  e alteradas a cada interação com o usuário.
+Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
+
 
 ### A Criação e o Estado Inicial
 Criado antes da criação dos elementos DOM, a tabela segue um critério que define um padrão chave valor, cada chave representa um input e cada valor representa a dependência a ser resolvida e a dependência resolvida.
