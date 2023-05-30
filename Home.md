@@ -1,6 +1,14 @@
 ## Por que esse Projeto?
 Você ja parou para pensar em quanto tempo você gasta para criar uma interface que garante todas as consistencias necessárias a cada propriedade? E quanto a suas interfaces de API's, como você faria para desenvolver todo o front-end de modo que todo o suporte a solicitações HTTP fosse sólido? E se você optar em desenvolver mais de um projeto distribuido, como faria para ter o mesmo espaço de trabalho? É pensando em tudo isso que o projeto Rucula está sendo desenvolvido. A seguir mostraremos alguns dos conceitos mais importates do projeto Rucula.
 
+## O Conceito de Janelas
+No Rúcula, tudo que é relacionado a interface de usuário está dentro de uma Janela. Essas Janelas são o bloco pai e é dentro delas que haverá os menores blocos de contrução, chamados de frames.
+
+#### Os Frames 
+Os Frames são a representação gráfica dos objetos. Assim como os objetos contém nome, propriedades, tipos e  cardinalidade, os Frames também.  
+
+Os nomes dos objetos equivalem ao nome do Frame, as propriedades dos objetos representam os componentes inputs do Frame, os tipos das propriedades dos objetos nos Frames são representados como textos, números, rádio buttons, checkbox e lista de seleção, por fim a cardinalidade é o que indica se o Frame é estático "1-1" ou se ele é dinâmico "1-1*n".
+
 ## Conceito de Objeto Soft
 Como o nome sugere, a criação de objetos no Rucula deve ser leve, pois é inviavel do ponto de vista de consistencias, mensagens e manipulação de propridades, um processo que seja executado em um conjunto de todas as possiveis propriedades.
 ### A Inicialização dos objetos
@@ -80,6 +88,11 @@ Usuário.id. 1,2:32 e Usuário.idade 1,2:2,3:18,4:80
 ### O Declinio dos Objetos Resolvidos 📉
 Como citado anteriormente, além da tabela de dependência, existe uma lista de dependências não resolvidas. Essas dependências são criadas, removidas  e alteradas a cada interação com o usuário.
 Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
+
+## O mediator HTTP
+Além da criação e manipulação dos componentes da interface de usuário, o projeto Rúcula também presta suporte a solicitações HTTP. O projeto Rúcula é isso, suporte fron-end e back-end.
+
+### As operações CRUD e os Links de Suporte
 
 
 
