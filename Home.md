@@ -15,7 +15,7 @@ Manter o controle sobre as propriedades de uma janela deve ser uma tarefa obriga
 
 **Nota:Além da tabela de dependência que mantém todas as dependências a serem resolvidas, por baixo dos panos também existe uma lista dependências não resolvidas, essa lista é um ponteiro para a tabela, e ela auxilia na performance dos inputs não resolvidas.**
 
-### O Declinio dos Objetos Resolvidos
+### O Declinio dos Objetos Resolvidos 📉
 Como citado anteriormente, além da tabela de dependência, existe uma lista de dependências não resolvidas. Essas dependências são criadas, removidas  e alteradas a cada interação com o usuário.
 Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
 
