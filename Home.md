@@ -76,7 +76,6 @@ Com essas definições, a rotina da tabela de dependência cria uma linha de dep
 
 **Observação**: O ultimo `.` na chave presenta a cardinalidade, como não tem nada após ele, isso indica que é de 1-1, se fosse um objeto do tipo array, seria algo assim:  `Usuário.id.0 Usuario.nome.0 Usuário.idade.0`
 
-
 #### As partes lógicas da Chave
 
 As chaves são construídas a partir de três partes lógicas, [Objeto.Propriedade.Linha].
@@ -115,6 +114,8 @@ Vamos ao exemplo: Como vimos anteriormente, temos o Objeto usuario, tem três pr
 ### O Declinio das Dependêcias📉
 Como citado anteriormente, além da tabela de dependência, existe uma lista de dependências não resolvidas. Essas dependências são criadas, removidas  e alteradas a cada interação com o usuário.
 Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
+
+### A Dependência Snapshot 🆘
 
 ## O mediator HTTP 💻📡
 Além da criação e manipulação dos componentes da interface de usuário, o projeto Rucula também presta suporte a solicitações HTTP. O projeto Rucula é isso, suporte fron-end e back-end.
