@@ -2,7 +2,7 @@
 Você ja parou para pensar em quanto tempo você gasta para criar uma interface que garante todas as consistencias necessárias a cada propriedade? E quanto a suas interfaces de API's, como você faria para desenvolver todo o front-end de modo que todo o suporte a solicitações HTTP fosse sólido? E se você optar em desenvolver mais de um projeto distribuido, como faria para ter o mesmo espaço de trabalho? É pensando em tudo isso que o projeto Rucula está sendo desenvolvido. A seguir mostraremos alguns dos conceitos mais importates do projeto Rucula.
 
 ## O Conceito de Janelas 🗔
-No Rúcula, tudo que é relacionado a interface de usuário está dentro de uma Janela. Essas Janelas são o bloco pai e é dentro delas que haverá os menores blocos de contrução, chamados de frames.
+No Rucula, tudo que é relacionado a interface de usuário está dentro de uma Janela. Essas Janelas são o bloco pai e é dentro delas que haverá os menores blocos de construção, chamados de frames.
 
 #### Os Frames 🏖️🏝️🏜️
 Os Frames são a representação gráfica dos objetos. Assim como os objetos contém nome, propriedades, tipos e  cardinalidade, os Frames também.  
@@ -18,7 +18,7 @@ Após a criação dos objetos, as propriedades já estão aptas a serem criadas.
 
 **Nota:** Você deve estar se perguntando, **"Ok, mas se o objeto é criado a cada evento no input, isso não deixa o objeto anemico e com risco de ser enviado com propriedades inexistentes?** A resposta para isso é NÂO! A seguir mostraremos o conceito da **tabela de Dependencia**, que é sem duvidas o que dá sentido para as demais checagens das propriedades. 
 
-## Conceito da Tabela de Dependencia ⛔🔒 ✅🔓
+## Conceito da Tabela de Dependência ⛔🔒 ✅🔓
 Manter o controle sobre as propriedades de uma janela deve ser uma tarefa obrigatória e isso deve ser consistente. A tabela de dependência fornece tudo que é necessário para o correto funcionamento de cada input na janela.
 
 **Nota:Além da tabela de dependência que mantém todas as dependências a serem resolvidas, por baixo dos panos também existe uma lista dependências não resolvidas, essa lista é um ponteiro para a tabela, e ela auxilia na performance dos inputs não resolvidas.**
@@ -90,7 +90,7 @@ Como citado anteriormente, além da tabela de dependência, existe uma lista de 
 Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
 
 ## O mediator HTTP 💻📡
-Além da criação e manipulação dos componentes da interface de usuário, o projeto Rúcula também presta suporte a solicitações HTTP. O projeto Rúcula é isso, suporte fron-end e back-end.
+Além da criação e manipulação dos componentes da interface de usuário, o projeto Rucula também presta suporte a solicitações HTTP. O projeto Rucula é isso, suporte fron-end e back-end.
 
 ### As operações CRUD e os Links de Suporte
 
