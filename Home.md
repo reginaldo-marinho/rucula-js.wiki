@@ -1,7 +1,7 @@
 ## Por que esse Projeto?
 Você ja parou para pensar em quanto tempo você gasta para criar uma interface que garante todas as consistencias necessárias a cada propriedade? E quanto a suas interfaces de API's, como você faria para desenvolver todo o front-end de modo que todo o suporte a solicitações HTTP fosse sólido? E se você optar em desenvolver mais de um projeto distribuido, como faria para ter o mesmo espaço de trabalho? É pensando em tudo isso que o projeto Rucula está sendo desenvolvido. A seguir mostraremos alguns dos conceitos mais importates do projeto Rucula.
 
-## O Conceito de Janelas
+## O Conceito de Janelas 🗔
 No Rúcula, tudo que é relacionado a interface de usuário está dentro de uma Janela. Essas Janelas são o bloco pai e é dentro delas que haverá os menores blocos de contrução, chamados de frames.
 
 #### Os Frames 
