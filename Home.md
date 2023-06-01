@@ -17,7 +17,7 @@ Vejamos a tabela de para entre Objeto e Frame
 |Nome|Usuario|Usuario|
 |Propriedade|Id|Id|
 |Tipo|string,numero,boolean,data|input(text, number, checkbox) select(lista de seleção), radios|
-|Propriedade|1-1 ou 1-1*N|1-1 ou 1-1*N|
+|Propriedade|1-1 ou 1-1*N|`block ou line`|
 
 ## Conceito de Objeto Soft 🧩
 Como o nome diz, os objetos no Rucula são leves, e o que isso significa? Significa que durante a inicialização da janela, os objetos são criados sem 
@@ -116,6 +116,18 @@ Como citado anteriormente, além da tabela de dependência, existe uma lista de 
 Isso que dizer que no início da Janela, quase todos, senão todos os inputs do usuário estarão como com dependência e a cada evento foco, estarão prontos para saírem da lista de **Dependências não Resolvidas**.
 
 ### A Dependência Snapshot 🆘
+Como sabemos, até agora aprendemos que os Objetos podem ser de 1-1 ou de 1-1*N, logo podemos afirmar que 1-1 pode ser definido como um Objeto estático e 1-1*N como um Objeto dinâmico. Nessa sessão, vamos focar nos Objetos dinâmicos.
+
+#### A Manipulação dos Objetos Dinâmicos na Interface de Usuário
+
+No Rucula, os Objetos do tipo array, na sua representação gráfica são Frames do tipo `line`, esses frames prestam suporte a criação e remoção de linhas, você pode utilizar os comandos: `Alt+a` para adicionar um novo linha e `Alt+d` para remover um linha.
+
+
+
+
+
+
+
 
 ## O mediator HTTP 💻📡
 Além da criação e manipulação dos componentes da interface de usuário, o projeto Rucula também presta suporte a solicitações HTTP. O projeto Rucula é isso, suporte fron-end e back-end.
