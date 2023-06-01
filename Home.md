@@ -122,10 +122,19 @@ Como sabemos, até agora aprendemos que os Objetos podem ser de 1-1 ou de 1-1*N,
 
 No Rucula, os Objetos do tipo array, na sua representação gráfica são Frames do tipo `line`, esses frames prestam suporte a criação e remoção de linhas, você pode utilizar os comandos: `Alt+a` para adicionar um novo linha e `Alt+d` para remover um linha.
 
+O que acontece quando se deseja adicionar uma nova linha? Antes de responder essa pergunta, vamos explicar o que acontece no processo de criação dos Frames do tipo `line`.
+
+Durante a criação dos frames do tipo `line`
+o Rucula obtém o estado inicial da primeira linha que é criada em cada Frame da Janela e guarda em um Array do tipo HTMLElemet, isso ajuda na criação de novas linhas utilizando métodos de clone.
+
+Como dito acima, criar linhas no Rucula é simples, bastando clonar o elemento do array, entretanto, só isso não é o suficiente para garantir a consistência da Janela. Para que tudo funcione de uma forma  efetiva, para cada evento, seja ele criação ou remoção, o Rucula também adiciona ou remove sua representação na Tabela de Dependência.
+
+Bom, até agora aprendemos sobre como funciona todo o sistema para os Frames, mas onde que entra a bendita ** Dependência Snapshot**? Certo, agora podemos falar.
+
+Assim como no início em que as dependencias são adicionadas na Tabela de Dependência, para cada nova linha criada, novas dependências também são adicionadas, o que pega aqui é que o Rucula deve ser capaz de obter um modelo que represente o estado inicial das dependências referente ao Frame. Para isso o Rucula criar no início da Criação da 
 
 
-
-
+ o mesmo serve para a remoção de linha, para cada linha removida, dependências pertinentes a ela também são excluídas.
 
 
 
