@@ -3,7 +3,7 @@ Você já parou para pensar em quanto tempo você gasta para criar uma interface
 É pensando em tudo isso que o projeto Rucula está sendo desenvolvido. A seguir mostraremos os conceitos mais importantes do projeto Rucula.
 
 ## O Conceito de Janelas 🗔
-No Rucula, tudo que é relacionado a interface de usuário está dentro de uma Janela. Abaixo da janela o componente mais inferior que é o **Frame**, uma janela pode ter um ou mais Frames. 
+No Rucula, tudo que é relacionado a interface de usuário está dentro de uma Janela. Abaixo da janela o componente mais inferior é o **Frame**, uma janela pode ter um ou mais Frames. 
 
 #### Os Frames 🏖️🏝️🏜️
 Os Frames são a representação gráfica dos Objetos. Assim como os objetos tem nome, propriedades, tipos e cardinalidade, os Frames também.  
