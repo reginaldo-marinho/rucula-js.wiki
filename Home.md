@@ -8,7 +8,7 @@ No Rucula, tudo que é relacionado a interface de usuário está dentro de uma J
 #### Os Frames 🏖️🏝️🏜️
 Os Frames são a representação gráfica dos Objetos. Assim como os objetos tem nome, propriedades, tipos e cardinalidade, os Frames também.  
 #### Os Objetos <--> Os Frames
-Como mencionado, os Frames são a representação gráfica dos objetos, logo, cada atributo de um objeto equivale ao mesmo atributo do Frame.  Está entendendo? Se eu configurar uma janela para três frames, terei na UI, uma janela com três Frames. Isso é ótimo!
+Como mencionado, os Frames são a representação gráfica dos objetos, logo, cada atributo de um objeto equivale ao mesmo atributo do Frame.  Está entendendo? Se eu configurar uma janela para três Objetos, terei na UI, uma janela com três Frames. Isso é ótimo!
 
 Vejamos a tabela de para entre Objeto e Frame
 
